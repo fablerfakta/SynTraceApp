@@ -9,6 +9,9 @@ Allt som ändras i SynMap skrivs upp här, nyast överst. Läs den överst i bö
 - Skriv för en människa, inte för en dator. Säg vad användaren märker eller vad den andra behöver veta, inte vilka rader som ändrats.
 - Nämn det som är ofärdigt eller trasigt, så att den andra inte tror att det fungerar.
 
+## 2026-11-30
+- **Repo** – Regeln om att Rickard måste tillfrågas är borttagen. Cajsa bestämmer nu ensam och får ändra allt som Rickard har bestämt utan att fråga honom eller märka commiten med "Ändrar Rickards beslut:" (ny rad överst i CLAUDE.md och i BESLUT.md). På GitHub fanns ingen spärr: main har inget grenskydd, inga regeluppsättningar och ingen CODEOWNERS. Gå tillbaka med `git revert`. (Rickard)
+
 ## 2026-11-16
 - **Repo** – Historiken är omskriven på alla tre grenarna (main, cajsa-synmap, claude/samarbetsregler): de tolv porträtten av levande personer (PIMG) är borttagna ur alla commits (där PIMG fanns står nu `const PIMG = {};`), och Cajsas e-postadress i commit-författarna är utbytt mot noreply-adressen cajsag73@users.noreply.github.com. Innehållet i main är oförändrat, så appen, sidan och Play påverkas inte, men alla commit-ID:n är nya. Cajsa bestämde detta och körde `git push --force-with-lease` utan att Rickard hunnit svara på frågan i ARBETE.md. Rickard: klona om repot (`git clone` på nytt, pusha inte gamla kopior tillbaka) och pusha eventuella ej pushade ändringar som en ny commit ovanpå nya main. Det går inte att ångra med `git revert`; en kopia av den gamla historiken finns bara lokalt hos Cajsa (git bundle) eftersom den innehåller porträtten. Din e-postadress står kvar i en commit; säg till om den ska bytas. Ofärdigt: GitHub Support måste be att få cachade commits rensade, och forkar av repot måste tas bort. (Cajsa)
 
